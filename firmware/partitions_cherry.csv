@@ -1,0 +1,8 @@
+# Cherry flash layout for the StickS3 (8 MB flash). Used by platformio.ini since the
+# "sounds and voice" milestone. The "spiffs" part holds a LittleFS file area (data/ folder).
+# One app slot (no over-the-air updates: Cherry is updated over USB) and a big file area.
+# Name,    Type, SubType,  Offset,   Size
+nvs,       data, nvs,      0x9000,   0x5000
+factory,   app,  factory,  0x10000,  0x300000
+spiffs,    data, spiffs,   0x310000, 0x4E0000
+coredump,  data, coredump, 0x7F0000, 0x10000

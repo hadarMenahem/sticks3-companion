@@ -1,0 +1,52 @@
+# ---- PlatformIO / Arduino build output ----
+.pio/
+.pioenvs/
+.piolibdeps/
+.clang_complete
+.gcc-flags.json
+.ccls
+compile_commands.json
+build/
+*.elf
+*.bin
+*.map
+*.o
+*.a
+
+# ---- Editors and OS files ----
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Secrets (never commit these) ----
+firmware/include/config.h
+config.h
+secrets.h
+.env
+*.env
+*_api_key*
+*.pem
+*.key
+
+# ---- Desktop simulator build output ----
+firmware/sim/libs/
+firmware/sim/obj/
+firmware/sim/obj_win/
+firmware/sim/cherry_sim
+firmware/sim/cherry_sim.exe
+firmware/sim/windows/*.zip
+firmware/sim/windows/pkg/
+
+# ---- Voice tools output (raw ElevenLabs files; converted copies live in firmware/data/voice) ----
+audio/
+audio_master/
+
+# ---- Python ----
+__pycache__/
+*.pyc
+.venv/
+venv/

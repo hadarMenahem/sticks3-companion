@@ -1,0 +1,43 @@
+Making all of Cherry's voice files at once (Windows)
+=====================================================
+
+You need: Python, your ElevenLabs API key, and the voice ID. About 10 minutes the first time.
+
+1. Install Python (once)
+   - Go to python.org > Downloads > Windows, install it.
+   - On the first install screen, TICK "Add python.exe to PATH".
+
+2. Get two files into one folder on your PC, for example C:\cherry-voice
+   - SCRIPT.md          (from cherry-firmware)
+   - make_voice.py      (from cherry-firmware/tools)
+
+3. Get your API key
+   - ElevenLabs website > your profile (bottom left) > API Keys > Create.
+   - If it asks for permissions, Text to Speech is enough.
+   - Keep it private. The script asks for it each time and never saves it.
+   - When it asks, the key stays INVISIBLE as you paste (like a password). Ctrl+V may not
+     work there: RIGHT-CLICK in the black window to paste, then press Enter.
+   - Or, before running, type:  set ELEVENLABS_API_KEY=your-key-here
+     (works until you close that window; then it won't ask).
+
+4. Get the voice ID
+   - Voices > find "Dalit - Natural Israeli Hebrew" (add it to My Voices if it isn't there).
+   - Open its menu (...) > Copy voice ID.
+
+5. Run it
+   - Open the folder, click the address bar, type  cmd  and press Enter.
+   - First, check how many characters it will use (free, no API call):
+         python make_voice.py --dry-run
+   - (The Hebrew may show as boxes in the black window. That is only the window's font;
+     the script reads and sends the Hebrew correctly.)
+   - Make ONE line and listen to it in the new "audio" folder:
+         python make_voice.py --only greet_01
+   - If it sounds like the website did, make the rest:
+         python make_voice.py
+   - It skips files it already made, so if it stops (credits, internet), just run it again.
+   - To redo one line you don't like:   python make_voice.py --redo happy_02
+
+6. Zip the "audio" folder and upload it to the Cherry thread.
+
+By default it skips the lines that say "צ'רי" (she may rename her) and the chat-mode fb_ lines.
+Add --all to make those too.

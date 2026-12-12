@@ -1,0 +1,20 @@
+Cherry simulator for Windows
+============================
+
+1. Unzip this whole folder (right-click the zip > Extract All). Keep everything together:
+   cherry_sim.exe, SDL2.dll and the "voice" folder (Cherry's recorded lines).
+2. Double-click cherry_sim.exe.
+   If Windows says "Windows protected your PC", click "More info", then "Run anyway".
+   (It shows that for any program that isn't signed by a company.)
+
+Keys (click the window first):
+  Space or Left arrow  = front button -> happy face
+  Hold S               = shake -> dizzy face
+  L / R                = turn the window
+  1 - 6                = zoom
+
+Turn your sound on: Cherry says hello when she starts, talks when you press the
+button or shake her, and now and then says something if you leave her alone.
+(The battery lines only happen on the real stick.)
+
+Close the window to quit.
