@@ -48,7 +48,7 @@ the toy can say.
 
 Video: [docs/images/demo.mp4](docs/images/demo.mp4) (with sound)
 
-<img width="1536" height="2048" alt="WhatsApp Image 2026-12-12 at 19 22 57" src="https://github.com/user-attachments/assets/17e973e5-4cb2-411b-b503-e72a8995170e" />
+<img width="600" height="1000" alt="WhatsApp Image 2026-12-12 at 19 22 57" src="https://github.com/user-attachments/assets/17e973e5-4cb2-411b-b503-e72a8995170e" />
 
 
 | The faces, rendered from the real drawing code | The 3D-printable body (work in progress) |
