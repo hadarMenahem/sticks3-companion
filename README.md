@@ -1,3 +1,4 @@
+attachments/assets/ca252602-9e12-4d62-8e40-e1cf59dc4f25" />
 # Cherry: a StickS3 companion
 
 A small companion gadget I'm building for my niece on an M5Stack StickS3 (ESP32-S3).
@@ -48,12 +49,14 @@ the toy can say.
 
 Video: [docs/images/demo.mp4](docs/images/demo.mp4) (with sound)
 
-<img width="600" height="1000" alt="WhatsApp Image 2026-12-12 at 19 22 57" src="https://github.com/user-attachments/assets/17e973e5-4cb2-411b-b503-e72a8995170e" />
+
+
 
 
 | The faces, rendered from the real drawing code | The 3D-printable body (work in progress) |
 |---|---|
-| ![faces](docs/images/faces.png) | ![body](docs/images/body-preview.png) |      
+| ![faces](docs/images/faces.png) | ![body](docs/images/body-preview.png) |   
+<img width="364" height="279" alt="WhatsApp Image 2026-12-12 at 19 22 57" src="https://github.com/user-attachments/assets/42cb404b-21d5-4c66-ac17-91e131a017eb" />
 
 ## Hardware
 
