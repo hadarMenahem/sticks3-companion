@@ -22,7 +22,9 @@ microphone, and it can only play the recorded lines stored on the device.
   cheeks for 2 seconds, plus one of 5 happy lines. Pressing fast doesn't pile up lines.
 - **Talking mouth.** While a line plays on the calm face, the mouth opens and closes.
 - **Hello, idle lines and battery lines.** It says hello when switched on. Left alone, it says a small
-  line or a silly sound every 1 to 2 minutes, at most 3 times, then stays quiet until someone plays
+  line or a silly sound every 1 to 2 minutes, at most 3 times, then stays quiet until someone plays<img width="1536" height="2048" alt="WhatsApp Image 2026-12-12 at 19 22 57" src="https://github.com/user-attachments/assets/4104840a-9919-4f63-bdfe-a9320be76b2f" />
+<img width="1536" height="2048" alt="WhatsApp Image 2026-12-12 at 19 22 57" src="https://github.com/user-attachments/assets/42ed43ee-8620-4565-b641-6c74308663ca" />
+
   with it again. It says when the battery is low (15% or less), when it's plugged in and when it's full.
 - **Variety.** For each event it picks a random variant and never plays the same one twice in a row.
 
@@ -48,7 +50,7 @@ Video: [docs/images/demo.mp4](docs/images/demo.mp4) (with sound)
 
 | The faces, rendered from the real drawing code | The 3D-printable body (work in progress) |
 |---|---|
-| ![faces](docs/images/faces.png) | ![body](docs/images/body-preview.png) |
+| ![faces](docs/images/faces.png) | ![body](docs/images/body-preview.png) |      
 
 ## Hardware
 
